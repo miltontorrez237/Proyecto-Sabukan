@@ -10,8 +10,8 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 <!--fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 </head>
 <body>
@@ -46,39 +46,56 @@
     </header>
 
     <main>
-        <section class="section">
-            <div class="container">
-                <h1 class="section-title">NUESTRO SERVICIO</h1>
-                
-                <div class="row mb-5">
-                    <div class="col-md-6">
-                        <div class="about-image mb-3">
-                            <!-- <img src="../assets/img" alt="servicios"> -->
+    <section class="servicios-section">
+        <div class="container">
+            <h1 class="section-title text-center mb-5">NUESTRO SERVICIO</h1>
+            <div class="servicio-fila primera-fila">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+                        <div class="servicio-imagen-container">
+                            <img src="../assets/img/fondo servicios 1.png" 
+                                 alt="Detrás de cada creación de Sabukan" 
+                                 class="servicio-imagen img-fluid rounded">
                         </div>
                     </div>
-                    <div class="col-md-6">
-                        <h3>Detrás de cada creación</h3>
-                        <p>Detrás de cada creación de Sabukan hay manos con historia. Manos que cosen despacio, con la paciencia de quien aprendió el oficio mirando el hilo danzar sobre una vieja máquina de coser.</p>
-                        <p>Cada bolsa, cada producto, nace del amor por lo hecho a mano y del respeto por los materiales que nos ofrece la naturaleza.</p>
+                    
+                    <div class="col-lg-6">
+                        <div class="servicio-contenido">
+                            <h2 class="servicio-titulo">Detrás de cada creación</h2>
+                            <div class="servicio-texto">
+                                <p>Detrás de cada creación de Sabukan hay manos con historia. Manos que cosen despacio, con la paciencia de quien aprendió el oficio mirando el hilo danzar sobre una vieja máquina de coser.</p>
+                                <p>Cada bolsa, cada producto, nace del amor por lo hecho a mano y del respeto por los materiales que nos ofrece la naturaleza.</p>
+                            </div>
+                        </div>
                     </div>
+
                 </div>
-                
-                <div class="row">
-                    <div class="col-md-6 order-md-2">
-                        <div class="about-image mb-3">
-                            <!-- <img src="../assets/img" alt="productos"> -->
-                            [Imagen de productos]
+            </div>
+            
+            <div class="servicio-fila segunda-fila">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="servicio-contenido">
+                            <h2 class="servicio-titulo">Nuestros productos</h2>
+                            <div class="servicio-texto">
+                                <p>Nuestros productos están confeccionados con telas ecológicas y reutilizables, seleccionadas con dedicación para que duren, se vean bien y generen el menor impacto posible.</p>
+                                <p>Cada pieza tiene su ritmo, su textura, su propio carácter único. No buscamos la perfección industrial, sino la belleza de lo imperfecto y natural: aquello que nace del corazón y del respeto por la tierra.</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-md-6 order-md-1">
-                        <h3>Nuestros productos</h3>
-                        <p>Nuestros productos están confeccionados con telas ecológicas y reutilizables, seleccionadas con dedicación para que duren, se vean bien y generen el menor impacto posible.</p>
-                        <p>Cada pieza tiene su ritmo, su textura, su propio carácter único. No buscamos la perfección industrial, sino la belleza de lo imperfecto y natural: aquello que nace del corazón y del respeto por la tierra.</p>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="servicio-imagen-container">
+                            <img src="../assets/img/producto 2.png" 
+                                 alt="Productos ecológicos de Sabukan" 
+                                 class="servicio-imagen img-fluid rounded">
+                        </div>
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
+</main>
 
     <footer>
         <div class="container">

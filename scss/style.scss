@@ -1,0 +1,64 @@
+@use 'sections/header';
+@use 'sections/main';
+@use 'sections/footer';
+@use 'base/mediaqueries';
+@use 'componentes/carruseles';
+@use 'botones/botones';
+
+/* Reset de estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body 
+{
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+    background-color: #f7e2bd;
+    line-height: 1.6;
+    display: grid;
+    grid-template-areas:
+    "header"
+    "main"
+    "footer";
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 
+{
+    font-family: 'Lora', serif;
+    margin-bottom: 1rem;
+}
+
+.subtitle 
+{
+    font-family: 'Vollkorn', serif;
+}
+
+/* Acerca de */
+.about-content 
+{
+    display: grid;
+    gap: 2rem;
+}
+
+.about-text 
+{
+    order:2;
+}
+
+.about-image 
+{
+    order: 1;
+    min-height: 250px;
+    background-color: #737373;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #737373
+}
+
+/* Formulario */
