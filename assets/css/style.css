@@ -179,6 +179,7 @@ main {
 .section {
   padding: 2rem 1rem;
   background-color: #1f4d33;
+  height: 80vh;
 }
 
 .lead {
@@ -190,6 +191,7 @@ main {
 .servicios-section {
   padding: 80px 0;
   background-color: #1f4d33;
+  height: 80vh;
 }
 
 /* Estructura de cada fila */
@@ -206,13 +208,13 @@ main {
   position: relative;
   overflow: hidden;
   border-radius: 12px;
-  box-shadow: 0 15px 30px rgba(45, 80, 22, 0.1);
+  box-shadow: 0 15px 30px #737373;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .servicio-imagen-container:hover {
   transform: translateY(-5px);
-  box-shadow: 0 20px 40px rgba(45, 80, 22, 0.15);
+  box-shadow: 0 20px 40px #737373;
 }
 
 .servicio-imagen {
@@ -359,8 +361,8 @@ main {
 .form-floating > .form-control:focus,
 .form-floating > .form-select:focus {
   border-color: #1f4d33;
-  box-shadow: 0 0 0 0.25rem rgba(45, 80, 22, 0.25);
-  background-color: white;
+  box-shadow: 0 0 0 0.25rem #737373;
+  background-color: #ffffff;
 }
 
 .form-floating > .bi {
@@ -424,17 +426,33 @@ main {
   padding: 1rem;
 }
 
-/* Footer */
-footer {
+.footer {
   grid-area: footer;
   background-color: #1f4d33;
   color: #f7e2bd;
   padding: 2rem 0;
   text-align: center;
   bottom: 0;
+  width: 100%;
+  position: absolute;
 }
 
-/* media queries*/
+/* queries ESTRUCTURA*/
+@media (min-width: 375px) {
+  body {
+    grid-template: "header" auto "main" 1fr "footer" auto/1fr;
+  }
+  .hero {
+    padding: 3rem 2rem;
+  }
+  .section {
+    padding: 2rem;
+  }
+  footer {
+    padding: 2rem;
+    bottom: 0;
+  }
+}
 @media (min-width: 576px) {
   body {
     grid-template: "header" auto "main" 1fr "footer" auto/1fr;
@@ -447,6 +465,7 @@ footer {
   }
   footer {
     padding: 2rem;
+    bottom: 0;
   }
 }
 @media (min-width: 768px) {
@@ -644,7 +663,7 @@ footer {
     font-size: 1.4rem;
   }
   .servicio-imagen-container {
-    box-shadow: 0 10px 20px rgba(45, 80, 22, 0.1);
+    box-shadow: 0 10px 20px #737373;
   }
 }
 /*queries CONTACTO*/
@@ -781,6 +800,37 @@ footer {
   color: #1a1a1a;
 }
 
+/* Botones */
+.btn-primary {
+  background-color: #2d5016;
+  border-color: #2d5016;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #3a6520;
+  border-color: #3a6520;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px #737373;
+}
+
+.btn-success {
+  background-color: #3a6520;
+  border-color: #3a6520;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #1da851;
+  border-color: #1da851;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px #3a6520;
+}
+
 /* Reset de estilos base */
 * {
   margin: 0;
@@ -828,4 +878,4 @@ h1, h2, h3, h4, h5, h6 {
   color: #737373;
 }
 
-/* Formulario *//*# sourceMappingURL=style.css.map */
+/*# sourceMappingURL=style.css.map */

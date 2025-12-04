@@ -125,6 +125,7 @@ main
 {
     padding: 2rem 1rem;
     background-color: #1f4d33;
+    height: 80vh;
 }
 .lead {
     color: #f7e2bd;
@@ -136,6 +137,7 @@ main
 .servicios-section {
     padding: 80px 0;
     background-color: #1f4d33;
+    height: 80vh;
 }
 /* Estructura de cada fila */
 .servicio-fila {
@@ -149,12 +151,12 @@ main
     position: relative;
     overflow: hidden;
     border-radius: 12px;
-    box-shadow: 0 15px 30px rgba(45, 80, 22, 0.1);
+    box-shadow: 0 15px 30px #737373;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .servicio-imagen-container:hover {
     transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(45, 80, 22, 0.15);
+    box-shadow: 0 20px 40px #737373;
 }
 .servicio-imagen {
     width: 100%;
@@ -280,8 +282,8 @@ main
 .form-floating > .form-control:focus,
 .form-floating > .form-select:focus {
     border-color: #1f4d33;
-    box-shadow: 0 0 0 0.25rem rgba(45, 80, 22, 0.25);
-    background-color: white;
+    box-shadow: 0 0 0 0.25rem #737373;
+    background-color: #ffffff;
 }
 .form-floating > .bi {
     position: absolute;
@@ -291,8 +293,6 @@ main
     z-index: 5;
     color: #2d5016;
 }
-
-
 .btn-primary 
 {
     background-color: #1f4d33;
@@ -322,7 +322,6 @@ main
     gap: 1.5rem;
     padding: 0;
 }
-
 .product-card 
 {
     border: 1px solid #ffffff;
@@ -331,13 +330,11 @@ main
     transition: all 0.3s ease;
     background-color: #1f4d33;
 }
-
 .product-card:hover
 {
     box-shadow: 0 5px 15px #737373;
     transform: translateY(-5px);
 }
-
 .product-image
 {
     height: 180px;
@@ -347,7 +344,6 @@ main
     justify-content: center;
     color: #737373
 }
-
 .product-info
 {
     padding: 1rem;
