@@ -1,0 +1,58 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+// ESTILOS GENERALES DE SECCIONES ----
+main {
+    grid-area: main;
+    min-height: 70vh;
+    padding: $spacing-md 0;
+}
+
+.section {
+    padding: $spacing-md $spacing-sm;
+    background-color: $color-primary;
+    min-height: 80vh;
+    
+    .lead {
+        color: $color-secondary;
+        font-family: $font-primary;
+    }
+}
+
+.hero-section {
+    position: relative;
+    min-height: 90vh;
+    margin-top: 0;
+    @include flex-center;
+    
+    background: {
+        image: url('/assets/img/fondo-hero.jpg');
+        size: cover;
+        position: center;
+        repeat: no-repeat;
+        attachment: fixed;
+    }
+    
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        @include flex-center;
+    }
+    
+    .hero-container {
+        position: relative;
+        z-index: 2;
+    }
+    
+    .hero-content {
+        color: $color-dark;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: $spacing-md;
+        text-shadow: 2px 2px 8px $color-gray;
+        text-align: center;
+    }
+}

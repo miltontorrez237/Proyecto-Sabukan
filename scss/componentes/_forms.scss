@@ -1,0 +1,54 @@
+@use '../base/variables' as *;
+
+// COMPONENTE FORMULARIOS ----
+.form {
+    &-floating {
+        position: relative;
+    
+        > .label {
+            padding-left: 2.5rem;
+            color: $color-gray;
+        }
+        
+        > .form-control,
+        > .form-select {
+            padding-left: 2.5rem;
+            border: 2px solid #dee2e6;
+            border-radius: $border-radius-lg;
+            transition: all 0.3s ease;
+            background-color: $color-light;
+            
+            &:focus {
+                border-color: $color-primary;
+                box-shadow: 0 0 0 0.25rem rgba($color-gray, 0.30);
+                background-color: $color-white;
+            }
+        }
+        
+        > .bi {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            color: $color-accent;
+        }
+    }
+    .text-muted.d-block.mt-2 {
+        box-shadow:$shadow-md; 
+    }
+
+    &-check {
+        .form-check-input {
+            &:checked {
+                background-color: $color-primary;
+                border-color: $color-primary;
+            }
+            
+            &:focus {
+                border-color: $color-primary;
+                box-shadow: 0 0 0 0.25rem rgba($color-primary, 0.25);
+            }
+        }
+    }
+}

@@ -1,0 +1,50 @@
+@use '../base/variables' as *;
+
+//  TEMA Y ESTILOS VISUALES GLOBALES ----
+.content-text {
+    font: {
+        family: $font-primary;
+        size: 1.2rem;
+    }
+    line-height: 1.8;
+    color: adjust($color-gray, 20%);
+    margin-bottom: 0;
+}
+
+.lead {
+    p {
+        margin-bottom: 1rem;
+        
+        &:last-of-type {
+            margin-bottom: 0;
+        }
+    }
+}
+
+// Animaciones globales ----
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+//  Animaciones----
+.hero-content,
+.content-card,
+.servicio-fila {
+    animation: fadeIn 0.8s ease-out;
+}
+
+.btn {
+    animation: slideUp 0.5s ease-out;
+}

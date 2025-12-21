@@ -1,0 +1,69 @@
+@use '../base/variables' as *;  
+
+// COMPONENTE BOTONES ----
+.btn {
+    display: inline-block;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid transparent;
+    border-radius: $border-radius-pill;
+    padding: 0.75rem 2rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+    
+    // Variantes ----
+    &-hero {
+        background-color: $color-primary;
+        color: $color-secondary;
+        border-color: $color-secondary;
+        font-size: 1.1rem;
+        
+        &:hover {
+            background-color: transparent;
+            color: $color-white;
+            transform: translateY(-3px);
+            box-shadow: $shadow-md;
+        }
+    }
+    }
+
+    .btn.btn-primary.btn-lg {
+        padding: 1rem 2.5rem;
+        font-size: 1.125rem;
+        background-color: $color-primary;
+        &:hover {
+            box-shadow: $shadow-lg;
+            background-color: $color-white;
+            color:$color-primary; 
+            border-color: $color-primary;
+        }
+    }
+    .btn.btn-outline-secondary.me-md-2 {
+        padding: 0.5rem 1.5rem;
+        font-size: 1rem;
+        color: $color-white;
+        background-color:$color-gray;
+        &:hover {
+            background-color: $color-danger;
+            color: $color-white;
+            border-color: $color-white;
+        }
+    }
+    .btn.btn-success.btn-lg.w-100.d-flex.align-items-center.justify-content-center {
+        &:hover {
+            color: $color-accent;
+            background-color: $color-light;
+        }
+        background-color: green;
+        border-color: $color-white;
+    .bi.bi-whatsapp.me-2 {
+        font-size: 1.25rem;
+        vertical-align: middle;
+        }
+    }
+    
+    
+
+    

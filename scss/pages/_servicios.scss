@@ -1,0 +1,118 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+// PÁGINA SERVICIOS ----
+.servicios-section {
+    padding: $spacing-lg 0;
+    background-color: $color-primary;
+    
+    .servicio-fila {
+        margin-bottom: $spacing-xl;
+        
+        &:last-child {
+            margin-bottom: 0;
+        }
+        
+        &.segunda-fila {
+            .servicio-titulo::after {
+                left: auto;
+                right: 0;
+                
+                @media (max-width: $breakpoint-md) {
+                    left: 50%;
+                    right: auto;
+                    transform: translateX(-50%);
+                }
+            }
+        }
+        
+        .servicio-imagen-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: $border-radius-lg;
+            box-shadow: $shadow-lg;
+            @include card-hover-effect;
+            
+            .servicio-imagen {
+                width: 100%;
+                height: auto;
+                display: block;
+                transition: transform 0.5s ease;
+            }
+            
+            &:hover .servicio-imagen {
+                transform: scale(1.03);
+            }
+        }
+        
+        .servicio-contenido {
+            padding: 0 2rem;
+            color: $color-white;
+            
+            @media (max-width: $breakpoint-md) {
+                padding: 0;
+                text-align: center;
+            }
+            
+            .servicio-texto p {
+                font-size: 1.1rem;
+                line-height: 1.8;
+                color: $color-secondary;
+                margin-bottom: 1.25rem;
+                font-family: $font-primary;
+                
+                &:last-child {
+                    margin-bottom: 0;
+                }
+                
+                @media (max-width: $breakpoint-md) {
+                    font-size: 1rem;
+                    text-align: left;
+                }
+            }
+        }
+        
+        @media (max-width: $breakpoint-md) {
+            margin-bottom: $spacing-lg;
+            
+            .row {
+                flex-direction: column;
+            }
+            
+            .servicio-imagen-container {
+                margin-bottom: 1.875rem;
+            }
+            
+            .order-lg-1,
+            .order-lg-2 {
+                order: 0 !important;
+            }
+        }
+    }
+    
+    @media (max-width: $breakpoint-lg) {
+        padding: $spacing-lg 0;
+        
+        .servicio-fila {
+            margin-bottom: $spacing-lg;
+        }
+        
+        .servicio-contenido {
+            padding: 0 1.25rem;
+        }
+    }
+    
+    @media (max-width: $breakpoint-md) {
+        padding: $spacing-md 0;
+        
+        .servicio-fila {
+            margin-bottom: $spacing-md;
+        }
+    }
+    
+    @media (max-width: $breakpoint-sm) {
+        .servicio-imagen-container {
+            box-shadow: $shadow-md;
+        }
+    }
+}

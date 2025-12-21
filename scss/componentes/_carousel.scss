@@ -1,0 +1,87 @@
+@use '../base/variables' as *;
+@use '../base/extends' as *;
+@use '../base/mixins' as *;
+
+// COMPONENTE CARRUSEl ----
+.carrusel-section-py-5 {
+    @media (max-width: $breakpoint-xl) {
+            height: 500px;
+        }
+        @media (max-width: $breakpoint-lg) {
+            height: 350px;
+        }
+        
+        @media (max-width: $breakpoint-md) {
+            height: 300px;
+        }
+        
+        @media (max-width: $breakpoint-sm) {
+            height: 250px;
+        }
+        @media (max-width: $breakpoint-md) {
+                width: 40px;
+                height: 40px;
+                margin: 0 10px;
+            }
+    .carousel-item.active {
+        @include flex-center;
+        @include card-hover-effect;
+        height: 600px;
+        background-size: cover;
+        background-position: center;
+        @media (max-width: $breakpoint-xl) {
+            height: 500px;
+        }
+        @media (max-width: $breakpoint-lg) {
+            height: 350px;
+        }
+        
+        @media (max-width: $breakpoint-md) {
+            height: 300px;
+        }
+        
+        @media (max-width: $breakpoint-sm) {
+            height: 250px;
+        }
+
+    }
+    .carousel-item {
+        @include flex-center;
+        height: 600px;
+        background-size: cover;
+        background-position: center;
+        @media (max-width: $breakpoint-xl) {
+            height: 500px;
+        }
+        @media (max-width: $breakpoint-lg) {
+            height: 350px;
+        }
+        
+        @media (max-width: $breakpoint-md) {
+            height: 300px;
+        }
+        
+        @media (max-width: $breakpoint-sm) {
+            height: 250px;
+        }
+
+    }
+}
+
+.d-block.w-100.carousel-img {
+    &:hover {
+        transform: scale(1.02);
+        transition: transform 0.3s ease;
+    } 
+        max-height: 100%;
+        object-fit: contain;
+        border-radius: $border-radius-xl;
+    } 
+    .info {
+        font-size:1.1rem ;
+            &:hover {
+                color: $color-black;
+                box-shadow: $shadow-sm;
+
+            }
+        }

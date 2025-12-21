@@ -1,0 +1,52 @@
+@use "sass:map";
+@use "maps" as mapa;
+
+// COLORES ----
+// Paleta principal
+$color-primary: map.get(mapa.$colors, 'primary');
+$color-secondary: map.get(mapa.$colors, 'secondary');
+$color-accent: map.get(mapa.$colors, 'accent');
+// Escala de grises
+$color-gray: map.get(mapa.$colors, 'gray');
+$color-dark: map.get(mapa.$colors, 'gray-dark');
+$color-light: map.get(mapa.$colors, 'gray-light');
+// Colores neutros
+$color-white: map.get(mapa.$colors, 'white');
+$color-black: map.get(mapa.$colors, 'black');
+// Colores semánticos
+$color-success: map.get(mapa.$colors, 'success');
+$color-info: map.get(mapa.$colors, 'info');
+$color-warning: map.get(mapa.$colors, 'warning');
+$color-danger: map.get(mapa.$colors, 'danger');
+
+// FUENTES ----
+$font-primary: 'Inter', sans-serif;
+$font-heading: 'Lora', serif;
+$font-accent: 'Vollkorn', serif;
+
+// ESPACIADOS ----
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 4rem;
+$spacing-xl: 8rem;
+
+// BORDES ----
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 20px;
+$border-radius-pill: 50px;
+
+// SOMBRAS ----
+$shadow-sm: 0 2px 5px rgba($color-gray, 0.2);
+$shadow-md: 0 5px 15px rgba($color-gray, 0.3);
+$shadow-lg: 0 10px 30px rgba($color-gray, 0.4);
+$shadow-xl: 0 20px 40px rgba($color-gray, 0.15);
+
+// BREAKPOINTS ----
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;

@@ -1,0 +1,65 @@
+@use '../base/variables' as *;
+
+// HEADER Y NAVEGACIÓN ----
+header {
+    background-color: $color-primary;
+    color: $color-white;
+    padding: $spacing-sm 0;
+    box-shadow: $shadow-sm;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    &-brand {
+        font: {
+            family: $font-heading;
+            weight: 700;
+            size: 1.5rem;
+        }
+        color: $color-white !important;
+        transition: color 0.3s ease;
+        
+        &:hover {
+            color: $color-dark !important;
+        }
+    }
+    
+    &-nav {
+        .nav-link {
+            color: $color-secondary;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            
+            &:hover,
+            &.active {
+                color: $color-white;
+                text-shadow: 0 0 10px $color-gray;
+            }
+        }
+    }
+    
+    &-collapse {
+        padding: $spacing-sm 0;
+        
+        @media (min-width: $breakpoint-md) {
+            background-color: $color-primary;
+        }
+        
+        @media (min-width: $breakpoint-lg) {
+            background-color: transparent;
+        }
+    }
+    
+    &-toggler {
+        &-icon {
+            color: $color-secondary;
+            padding: 5px;
+        }
+        
+        &:focus {
+            box-shadow: $shadow-md;
+        }
+    }
+}

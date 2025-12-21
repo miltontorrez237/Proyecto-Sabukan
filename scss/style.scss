@@ -1,62 +1,28 @@
-@use 'sections/header';
-@use 'sections/main';
-@use 'sections/footer';
-@use 'base/mediaqueries';
-@use 'componentes/carruseles';
-@use 'botones/botones';
 
-/* Reset de estilos base */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+// 1. BASE - Configuración fundamental
+@use "base/maps" as *;
+@use "base/variables" as *;   
+@use "base/reset";
+@use "base/typography";
+@use "base/mixins";
 
-body 
-{
-    font-family: 'Inter', sans-serif;
-    color: #1a1a1a;
-    background-color: #f7e2bd;
-    line-height: 1.6;
-    display: grid;
-    grid-template-areas:
-    "header"
-    "main"
-    "footer";
-    grid-template-rows: auto 1fr auto;
-    min-height: 100vh;
-}
+// 2. COMPONENTS - Componentes reutilizables
+@use "componentes/buttons";
+@use "componentes/cards";
+@use "componentes/forms";
+@use "componentes/carousel";
 
-h1, h2, h3, h4, h5, h6 
-{
-    font-family: 'Lora', serif;
-    margin-bottom: 1rem;
-}
+// 3. LAYOUT - Estructura general
+@use "layout/grid";
+@use "layout/header";
+@use "layout/footer";
+@use "layout/sections";
 
-.subtitle 
-{
-    font-family: 'Vollkorn', serif;
-}
+// 4. PAGES - Estilos específicos por página
+@use "pages/home";
+@use "pages/servicios";
+@use "pages/nosotros";
+@use "pages/contacto";
 
-/* Acerca de */
-.about-content 
-{
-    display: grid;
-    gap: 2rem;
-}
-
-.about-text 
-{
-    order:2;
-}
-
-.about-image 
-{
-    order: 1;
-    min-height: 250px;
-    background-color: #737373;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #737373
-}
+// 5. THEME - Estilos visuales globales
+@use "theme/theme";

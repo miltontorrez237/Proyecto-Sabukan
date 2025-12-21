@@ -1,0 +1,82 @@
+@use 'variables' as *; 
+@use 'mixins' as *; 
+
+//  TIPOGRAFÍA ESPECÍFICA ----
+.hero-title {
+    
+    font-family: $font-heading;
+    font-weight: 700;
+    font-size: 4rem;
+    margin-bottom: $spacing-sm;
+    letter-spacing: 2px;
+    
+    @media (min-width: $breakpoint-md) {
+        font-size: 2.5rem;
+    }
+    
+    @media (min-width: $breakpoint-lg) {
+        font-size: 3rem;
+    }
+    
+    @media (min-width: $breakpoint-xxl) {
+        font-size: 3.5rem;
+    }
+}
+
+.hero-subtitle {
+    font: {
+        family: $font-accent;
+        size: 1.5rem;
+        weight: 300;
+        margin-bottom: $spacing-md;
+        line-height: 1.4;
+    }
+}
+
+.section-title {
+
+    font-family: $font-heading;
+    font-weight: 600;
+    font-size: 2.5rem;
+    color: $color-secondary;
+    margin-bottom: $spacing-md;
+    text-align: center;
+    text-shadow: $shadow-xl;
+    &:hover{
+        color: $color-dark;
+    }
+    @media (max-width: $breakpoint-lg) {
+        font-size: 2rem;
+    }
+    
+    @media (max-width: $breakpoint-md) {
+        font-size: 1.8rem;
+    }
+}
+
+.servicio-titulo {
+    color: $color-secondary;
+    font: {
+        family: $font-heading;
+        weight: 600;
+        size: 2rem;
+    }
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 15px;
+    
+    @include title-decoration($color-accent);
+    
+    @media (max-width: $breakpoint-lg) {
+        font-size: 1.8rem;
+    }
+    
+    @media (max-width: $breakpoint-md) {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    
+    @media (max-width: $breakpoint-sm) {
+        font-size: 1.4rem;
+    }
+}

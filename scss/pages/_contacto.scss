@@ -1,0 +1,90 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+// PÁGINA CONTACTO ----
+.contact {
+    &-section {
+        padding: $spacing-lg 0;
+        background: $color-primary;
+        min-height: calc(100vh - 200px);
+        
+        @media (max-width: $breakpoint-lg) {
+            padding: $spacing-md 0;
+        }
+        
+        @media (max-width: $breakpoint-md) {
+            padding: 2.5rem 0;
+        }
+    }
+    
+    &-header {
+        p {
+            color: $color-secondary;
+        }
+    }
+    
+    &-subtitle,
+    &-form-title {
+        color: $color-accent;
+        font: {
+            family: $font-heading;
+            weight: 600;
+            size: 1.8rem;
+        }
+        
+        @media (max-width: $breakpoint-lg) {
+            font-size: 1.5rem;
+        }
+    }
+    
+    &-item {
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            transition: transform 0.3s ease;
+            
+            @media (max-width: $breakpoint-md) {
+                width: 40px;
+                height: 40px;
+            }
+        }
+        
+        &:hover .contact-icon {
+            transform: scale(1.1);
+        }
+    }
+    
+    &-header .section-title {
+        color: $color-secondary;
+    }
+    
+    .col-md-6 {
+        border: 1px solid #1f1f1f;
+    }
+    
+    // Ajustes para cards en contacto ----
+    .card-body {
+        @media (max-width: $breakpoint-md) {
+            padding: 2rem !important;
+        }
+        
+        @media (max-width: $breakpoint-sm) {
+            padding: 1.5rem !important;
+        }
+    }
+    
+    // Botones específicos de contacto ----
+    .btn {
+        @media (max-width: $breakpoint-md) {
+            width: 100%;
+            margin-bottom: 0.625rem;
+        }
+    }
+    
+    .d-md-flex {
+        @media (max-width: $breakpoint-md) {
+            flex-direction: column;
+        }
+    }
+}

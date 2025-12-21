@@ -1,0 +1,49 @@
+@use '../base/variables' as *;
+
+// SISTEMA DE GRID ----
+body {
+    display: grid;
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+header { grid-area: header; }
+main { grid-area: main; }
+footer { grid-area: footer; }
+
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-sm;
+    padding: 0;
+    
+    @media (min-width: $breakpoint-md) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @media (min-width: $breakpoint-lg) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    @media (min-width: $breakpoint-xl) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.about-content {
+    display: grid;
+    gap: $spacing-md;
+    
+    @media (min-width: $breakpoint-md) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "about-image about-text";
+        align-items: center;
+        
+        .about-text { grid-area: about-text; }
+        .about-image { grid-area: about-image; }
+    }
+}

@@ -1,0 +1,88 @@
+@use "variables" as *;
+
+//  EXTENDS DE CARDS----
+%card-base {
+    border-radius: $border-radius-xl;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $shadow-xl;
+        transition: transform 0.3s ease;
+    }
+}
+
+%card-with-border {
+    @extend %card-base;
+    border: 1px solid adjust($color-gray,10%);
+}
+
+%card-shadow {
+    @extend %card-base;
+    box-shadow: $shadow-lg;
+}
+
+%card-padded {
+    padding: $spacing-sm;
+}
+
+%card-padded-sm {
+    padding: $spacing-md;
+}
+
+%card-padded-lg {
+    padding: $spacing-xl;
+}
+
+%card-accent-border {
+    position: relative;
+    background-color: $color-primary;
+}
+
+%card-dark-theme {
+    background-color: $color-primary;
+    color: $color-white;
+    
+    a {
+        color: $color-secondary;
+        
+        &:hover {
+            color: $color-white;
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+    }
+}
+
+%card-light-theme {
+    background: $color-secondary;
+    color: $color-dark;
+}
+
+%card-image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: $border-radius-lg;
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    &:hover img {
+        transform: scale(1.05);
+        box-shadow: $shadow-xl;
+        transition: transform 0.5s all;
+    }
+}
+
+%card-hover-lift {
+    box-shadow: $shadow-xl;
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: $shadow-xl;
+        transition: transform 0.3s ease;
+    }
+}

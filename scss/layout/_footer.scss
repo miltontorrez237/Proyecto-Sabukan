@@ -1,0 +1,16 @@
+@use '../base/variables' as *;
+
+// FOOTER ----
+footer {
+    background-color: $color-primary;
+    color: $color-light;
+    padding: $spacing-md 0;
+    text-align: center;
+    margin-top: auto;
+    
+    .pie-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 $spacing-sm;
+    }
+}

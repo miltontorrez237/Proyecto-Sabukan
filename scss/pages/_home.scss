@@ -1,0 +1,14 @@
+@use '../base/variables' as *;
+
+//(index.html) ----
+.content-section {
+    padding: $spacing-xl 0;
+    background-color: $color-primary;
+    position: relative;
+}
+
+.carrusel-section {
+    background-color: $color-primary;
+    position: relative;
+    padding: $spacing-lg 0;
+}
