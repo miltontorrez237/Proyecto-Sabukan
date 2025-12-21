@@ -400,7 +400,6 @@ img {
 .card-body {
   border-radius: 20px;
   box-shadow: 0 20px 40px rgba(115, 115, 115, 0.15);
-  border-color: #ffffff;
 }
 
 .subtitle-catalogo {
@@ -725,7 +724,7 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url("/assets/img/fondo-hero.jpg");
+  background-image: url("../img/fondo-hero.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -755,7 +754,6 @@ main {
 }
 
 .content-section {
-  animation: fadeIn 1s ease forwards;
   padding: 8rem 0;
   background-color: #1f4d33;
   position: relative;
