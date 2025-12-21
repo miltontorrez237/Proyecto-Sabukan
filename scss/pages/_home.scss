@@ -2,6 +2,7 @@
 
 //(index.html) ----
 .content-section {
+    animation: fadeIn 1s ease forwards;
     padding: $spacing-xl 0;
     background-color: $color-primary;
     position: relative;

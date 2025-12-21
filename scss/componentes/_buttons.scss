@@ -11,10 +11,9 @@
     padding: 0.75rem 2rem;
     transition: all 0.3s ease;
     cursor: pointer;
-    
-    
     // Variantes ----
     &-hero {
+        animation: fadeIn 1s ease forwards;
         background-color: $color-primary;
         color: $color-secondary;
         border-color: $color-secondary;
@@ -63,7 +62,3 @@
         vertical-align: middle;
         }
     }
-    
-    
-
-    

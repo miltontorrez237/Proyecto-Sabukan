@@ -46,4 +46,12 @@ footer { grid-area: footer; }
         .about-text { grid-area: about-text; }
         .about-image { grid-area: about-image; }
     }
+    @media (min-width: $breakpoint-lg) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "about-image about-text";
+        align-items: center;
+        
+        .about-text { grid-area: about-text; }
+        .about-image { grid-area: about-image; }
+    }
 }

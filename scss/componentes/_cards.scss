@@ -14,9 +14,6 @@
     .content-body {
         text-align: center;
     }
-
-    // Variante específica
- 
 }
 
 // Card de producto
@@ -57,4 +54,15 @@
     box-shadow: $shadow-xl;
     border-color:$color-white;
     
+}.subtitle-catalogo {
+    color: $color-secondary;
+    font: {
+        family: $font-heading;
+        weight: 600;
+        size: 1.5rem;
+    }
+    align-content: center;
+    @media (max-width: $breakpoint-lg) {
+        font-size: 1.2rem;
+    }
 }

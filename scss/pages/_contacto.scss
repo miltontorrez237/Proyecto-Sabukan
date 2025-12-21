@@ -4,6 +4,7 @@
 // PÁGINA CONTACTO ----
 .contact {
     &-section {
+        animation: fadeIn 1s ease forwards;
         padding: $spacing-lg 0;
         background: $color-primary;
         min-height: calc(100vh - 200px);

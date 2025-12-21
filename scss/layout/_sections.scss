@@ -9,6 +9,7 @@ main {
 }
 
 .section {
+    animation: fadeIn 1s ease forwards;
     padding: $spacing-md $spacing-sm;
     background-color: $color-primary;
     min-height: 80vh;
